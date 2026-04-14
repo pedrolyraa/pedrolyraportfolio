@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp:*)",
+      "Bash(npx sv:*)",
+      "Bash(npm run:*)",
+      "Bash(node:*)",
+      "Bash(ls /c/dev/antigravityprojects/portifoliopedrolyra/node_modules/lucide-svelte/dist/icons/*.svelte)",
+      "Bash(xargs -I{} basename {} .svelte)",
+      "Bash(grep -iE \"^\\(github|linkedin|mail|send|arrow-down|menu|quote|graduation-cap|external-link|x\\)$\")",
+      "Bash(curl:*)",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(t['name'],'-',t['description'][:80]\\) for t in data['result']['tools']]\")"
+    ]
+  }
+}

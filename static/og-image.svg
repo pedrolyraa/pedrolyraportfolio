@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <!-- Blue ambient glow — top left -->
+    <radialGradient id="glow1" cx="18%" cy="30%" r="50%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a56db" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1a56db" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Cyan ambient glow — bottom right -->
+    <radialGradient id="glow2" cx="90%" cy="80%" r="45%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#006591" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#006591" stop-opacity="0"/>
+    </radialGradient>
+    <!-- PL monogram glow -->
+    <radialGradient id="plglow" cx="50%" cy="50%" r="50%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#1a56db" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#1a56db" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1200" height="630" fill="#111827"/>
+
+  <!-- Ambient glows -->
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- Subtle vertical grid lines -->
+  <line x1="200" y1="0" x2="200" y2="630" stroke="#ffffff" stroke-width="0.5" opacity="0.03"/>
+  <line x1="400" y1="0" x2="400" y2="630" stroke="#ffffff" stroke-width="0.5" opacity="0.03"/>
+  <line x1="600" y1="0" x2="600" y2="630" stroke="#ffffff" stroke-width="0.5" opacity="0.03"/>
+  <line x1="800" y1="0" x2="800" y2="630" stroke="#ffffff" stroke-width="0.5" opacity="0.03"/>
+  <line x1="1000" y1="0" x2="1000" y2="630" stroke="#ffffff" stroke-width="0.5" opacity="0.03"/>
+
+  <!-- Left border accent -->
+  <rect x="0" y="0" width="4" height="630" rx="0" fill="#1a56db" opacity="0.7"/>
+
+  <!-- ── LEFT CONTENT ── -->
+
+  <!-- Availability label -->
+  <text x="80" y="185"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="12" font-weight="700" fill="#60a5fa" letter-spacing="4">
+    DESENVOLVEDOR FULL STACK
+  </text>
+
+  <!-- Name: Pedro -->
+  <text x="80" y="296"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="82" font-weight="900" fill="#ffffff" letter-spacing="-3">
+    Pedro
+  </text>
+
+  <!-- Name: de Lyra (brand blue) -->
+  <text x="80" y="385"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="82" font-weight="900" fill="#1a56db" letter-spacing="-3">
+    de Lyra.
+  </text>
+
+  <!-- Blue accent bar -->
+  <rect x="80" y="412" width="110" height="4" rx="2" fill="#1a56db"/>
+
+  <!-- Tech stack line -->
+  <text x="80" y="468"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="17" font-weight="500" fill="#64748b" letter-spacing="0.3">
+    Java  ·  Spring Boot  ·  Angular  ·  React  ·  TypeScript
+  </text>
+
+  <!-- Domain -->
+  <text x="80" y="575"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="14" font-weight="500" fill="#374151" letter-spacing="0.5">
+    pedrolyraportfolio.vercel.app
+  </text>
+
+  <!-- ── RIGHT: PL MONOGRAM ── -->
+
+  <!-- Outer soft glow -->
+  <circle cx="990" cy="315" r="210" fill="url(#plglow)"/>
+
+  <!-- Outer dashed ring -->
+  <circle cx="990" cy="315" r="175"
+    fill="none" stroke="#1a56db" stroke-width="1"
+    stroke-dasharray="10 6" opacity="0.15"/>
+
+  <!-- Main ring -->
+  <circle cx="990" cy="315" r="155"
+    fill="none" stroke="#1a56db" stroke-width="1.5" opacity="0.25"/>
+
+  <!-- Inner fill circle -->
+  <circle cx="990" cy="315" r="148" fill="#1a56db" opacity="0.06"/>
+
+  <!-- PL text -->
+  <text x="990" y="372"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="118" font-weight="900"
+    fill="#ffffff" text-anchor="middle"
+    letter-spacing="-6" opacity="0.92">
+    PL
+  </text>
+</svg>
